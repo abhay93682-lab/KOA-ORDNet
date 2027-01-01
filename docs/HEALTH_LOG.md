@@ -43,3 +43,4 @@ Daily CI run: unit tests + 1-epoch smoke training on synthetic data.
 | 2026-12-29 | 3.12 | 2.16.0+cpu | 8 passed in 13.48s |
 | 2026-12-30 | 3.12 | 2.16.0+cpu | 8 passed in 8.51s |
 | 2026-12-31 | 3.12 | 2.16.0+cpu | 8 passed in 12.64s |
+| 2027-01-01 | 3.12 | 2.16.0+cpu | 8 passed in 8.88s |
